@@ -8,6 +8,9 @@ hardware key code needed to bucket each press as **character / word-break /
 delete**, and never reads the character that was produced. There is nowhere in
 the code or the data file that records *what* you typed.
 
+## How this was made
+This project was primarily built with Claude, just to test the capabilities of the tool. I've had this idea for a long time, but never got around to taking the time to learn Swift and iOS development. Really fun and I was able to do this in just an afternoon of prompting!
+
 ## What it shows
 
 **Menu bar** (click the keyboard icon):
